@@ -1,0 +1,1 @@
+Auxiliary source folder for future expansion (screens, components).

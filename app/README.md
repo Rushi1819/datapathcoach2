@@ -1,0 +1,1 @@
+This folder contains the Expo app. Use `npm install` then `npx expo start` to run.
